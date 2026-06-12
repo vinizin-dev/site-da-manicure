@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Marcos Vinicius">
+  <title>Studio Aline Nails</title>
+  <style>
+     *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#fff0f5;
+      color:#333;
+      transition:0.4s;
+    }
+
+    header{
+      background:#ff4f81;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:40px;
+    }
+
+    nav{
+      margin-top:15px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+    }
+
+    .banner{
+      height:500px;
+
+      background:
+      linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+      url('https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=1200&auto=format&fit=crop');
+
+      background-size:cover;
+      background-position:center;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .banner h2{
+      font-size:50px;
+      margin-bottom:15px;
+    }
+
+    .banner p{
+      font-size:20px;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      background:#ff4f81;
+      color:white;
+      padding:15px 30px;
+      border:none;
+      border-radius:30px;
+      text-decoration:none;
+      cursor:pointer;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#e43d6d;
+    }
+
+    section{
+      padding:60px 10%;
+    }
+
+    .titulo{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:35px;
+      color:#ff4f81;
+    }
+
+    .servicos{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      border-radius:15px;
+      text-align:center;
+      box-shadow:0 5px 15px rgba(233,30,99,0.5);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+    }
+
+    .card h3{
+      color:#ff4f81;
+      margin-bottom:10px;
+    }
+
+    .contato{
+      background:#ff4f81;
+      color:white;
+      text-align:center;
+      padding:40px;
+      border-radius:20px;
+      box-shadow:0 5px 15px rgba(233,30,99,0.5);
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    .botoes-js{
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      flex-wrap:wrap;
+      margin-top:30px;
+      color: #ff4f81;
+    }
+
+    @media(max-width:768px){
+
+      .banner h2{
+        font-size:35px;
+
+      }
+
+      nav a{
+        display:block;
+        margin:10px 0;
+      }
+
+    }
+
+    .btn-tema {
+      position: fixed;
+      top: 10px;
+      right: 10px;
+      background-color: #e43d6d;
+    }
+
+    .frase{
+    max-width: 700px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(233,30,99,0.5);
+    transition: 0.4s;
+    cursor: pointer;
+    justify-content: center;
+    margin: 20px auto;
+
+}
+
+.frase:hover{
+    transform: scale(1.05);
+    background: white;
+    color: black;
+    box-shadow: 0 8px 25px rgba(233,30,99,0.5);
+    display: center; 
+    
+        }
+  
+        .sta {
+      color: #ff4f81;
+        }
+
+        
+  iframe{
+    width:100%;
+    height:350px;
+    border:none;
+}
+
+
+  </style>
+</head>
+<body>
+  
+  <header>
+<div class="tema-topo">
+  <button class="btn-tema" onclick="mudarTema()">
+    🌙
+  </button>
+</div>
+
+    <h1>Studio Aline Nails</h1>
+
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#instagram">instagram</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="banner" id="inicio">
+    <div>
+      <h2>Unhas perfeitas para você</h2>
+      <p>Alongamento, esmaltação, blindagem e banho em gel</p>
+
+      <a class="btn" href="https://wa.me/553484008079" target="_blank">
+        Agendar Horário
+      </a>
+    </div>
+  </section>
+
+ 
+
+  <section id="servicos">
+    <h2 class="titulo">Nossos Serviços</h2>
+
+    <div class="servicos">
+
+      <div class="card">
+        <h3>Alongamento</h3>
+        <p>Unhas em gel com acabamento profissional e durabilidade.</p>
+      </div>
+
+      <div class="card">
+        <h3>Esmaltação</h3>
+        <p>Cores modernas e brilho intenso para suas unhas.</p>
+      </div>
+
+      <div class="card">
+        <h3>Blindagem</h3>
+        <p>Proteção extra para manter as unhas fortes e bonitas.</p>
+      </div>
+
+      <div class="card">
+        <h3>Banho em gel</h3>
+        <p>Fortalece e protege as unhas naturais com uma camada de gel, brilhantes e com aparência natural.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="instagram" style="padding:60px 10%; text-align:center;">
+
+  <h2 class="titulo">Nosso Instagram</h2>
+
+  <p style="margin-bottom:30px;">
+    Acompanhe nossos trabalhos e novidades no Instagram 💅
+  </p>
+
+  <a class="btn"
+     href="https://www.instagram.com/alinecosta_nailsdesigner?igsh=cDd5Z3djdGw1dGhy"
+     target="_blank">
+     Visitar Instagram
+  </a>
+
+  <div style="margin-top:40px;">
+
+    <iframe
+      src="https://www.instagram.com/alinecosta_nailsdesigner/embed"
+      width="100%"
+      height="350"
+      frameborder="0"
+      scrolling="no"
+      allowtransparency="true">
+    </iframe>
+
+  </div>
+
+</section>
+
+<div class="frase">
+
+  <h3 class="sta">Gostou do que você viu? </h3>
+
+<p>
+    Marque seu horário e permita-se viver uma experiência de beleza e cuidado especial!
+</p>
+
+</div>
+
+  <section id="contato">
+    <div class="contato">
+      <h2>Agende seu horário</h2>
+
+      <p>Entre em contato pelo WhatsApp</p>
+
+      <br>
+
+      <a class="btn" href="https://wa.me/553484008079" target="_blank">
+        Falar no WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Studio Aline Nails - Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+  function agendar() {
+
+  alert("Você será redirecionada para o WhatsApp 💅");
+
+  let mensagem =
+    "Olá, eu gostaria de agendar um horário, qual horário você teria disponível?";
+
+  window.open(
+    "https://wa.me/553484008079?text=" + encodeURIComponent(mensagem),
+    "_blank"
+  );
+
+}
+
+function mudarTema(){
+
+  const body = document.body;
+
+  const cards = document.querySelectorAll(".card");
+
+  const titulos = document.querySelectorAll(".titulo");
+
+  const links = document.querySelectorAll("nav a");
+
+
+  if(body.classList.contains("dark")){
+
+    body.classList.remove("dark");
+
+    body.style.backgroundColor = "#fff0f5";
+    body.style.color = "#333";
+
+
+    cards.forEach(card => {
+
+      card.style.background = "white";
+      card.style.color = "#333";
+
+    });
+
+
+    titulos.forEach(titulo => {
+
+      titulo.style.color = "#ff4f81";
+
+    });
+
+
+    links.forEach(link => {
+
+      link.style.color = "white";
+
+    });
+
+
+  }else{
+
+    // ATIVAR ESCURO
+    body.classList.add("dark");
+
+    body.style.backgroundColor = "#111";
+    body.style.color = "white";
+
+
+    cards.forEach(card => {
+
+      card.style.background = "#1e1e1e";
+      card.style.color = "white";
+
+    });
+
+
+    titulos.forEach(titulo => {
+
+      titulo.style.color = "#ff8fb1";
+
+    });
+
+
+    links.forEach(link => {
+
+      link.style.color = "#fff";
+
+    });
+
+  }
+
+}
+
+  </script>
+</body>
+</html>
